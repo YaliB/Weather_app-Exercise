@@ -1,24 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather app - Exercise</title>
-</head>
-<body>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body background="background.jpg">
+    <div id="main-content" class="container">
+      <h1>Weather App</h1>
+      <p>Real-time weather updates for any city worldwide.</p>
 
-    <div class="container">
-        <h1>Weather App</h1>
-        <p>Real-time weather updates for any city worldwide.</p>
+      <div id="weather-container">
         <form id="weather-form">
-            <input type="text" id="city-input" placeholder="Enter city name" required>
-            <button type="submit">Get Weather</button>
+          <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter city name"
+            required
+          />
+          <button type="button" onclick="GetWeather()">Get Weather</button>
         </form>
-        <div id="weather-result">TEMP RESULT PLACE</div>
+
+        <div id="result-container" class="container">
+          <div id="weather-result">TEMP RESULT PLACE</div>
+          <div id="weather-icon-container">
+            <i id="weatherIcon" class="fas"></i>
+          </div>
+        </div>
+      </div>
     </div>
 
+    <footer align="center">
+      <p>Created by Yali Babani</p>
+    </footer>
     <script src="script.js"></script>
-    
-</body>
+  </body>
 </html>

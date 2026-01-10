@@ -1,1 +1,41 @@
+body {
+  background-size: cover;
+  background-color: aqua;
+  /* text-align: center; */
+}
 
+.container {
+  text-align: center;
+  align-self: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: black;
+}
+
+#main-content {
+  margin-top: 15%;
+  /* background-color: white; */
+  padding: 20px;
+  border-radius: 10px;
+  /* display: inline-block; */
+}
+#result-container {
+  /* align-items: center;
+  justify-content: center;
+  text-align: center; */
+  background-color: blueviolet;
+  border-top: 3px;
+  padding-left: 15%;
+  padding-right: 15%;
+}
+
+#weatherIcon {
+    font-size: 4rem; 
+    margin-bottom: 20px;
+    color: #fff;
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}
